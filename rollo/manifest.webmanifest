@@ -1,0 +1,16 @@
+{
+  "name": "Rollo: Cámara Retro",
+  "short_name": "Rollo",
+  "description": "Cámara con estilos de rollo antiguo y marco de foto instantánea.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#16130F",
+  "theme_color": "#16130F",
+  "icons": [
+    { "src": "icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
